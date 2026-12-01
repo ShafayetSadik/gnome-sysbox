@@ -1,0 +1,6 @@
+{
+  "uuid": "sysbox@sowad",
+  "name": "Sysbox",
+  "description": "Minimal top-bar toggle showing power, CPU and RAM.",
+  "shell-version": ["50"]
+}
